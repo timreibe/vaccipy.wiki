@@ -4,6 +4,8 @@ aber bei welchen denn eigentlich genau?
 **Die Impfzentren sind in 17 Gruppen aufgeteilt.
 Du kannst den Code bei jedem Impfzentrum der Gruppe für die Terminsuche verwenden.**
 
+*Hinweis: Es kann vorkommen, dass manche Code-Konstellationen nicht funktionieren.*
+
 ### Baden-Württemberg - Gruppe 1
 | PLZ | Ort | Zentrumsname | Link |
 | --- | --- | ------------ | ---- |
