@@ -119,7 +119,7 @@ Du kannst den Code bei jedem Impfzentrum der Gruppe für die Terminsuche verwend
 | 20357 | Hamburg | Corona-Impfzentrum Hamburg | [Terminbuchung](https://353-iz.impfterminservice.de/impftermine/service?plz=20357) |
 
 
-### Hessen - Gruppe 10
+### Hessen - Gruppe 10 (nicht unterstützt durch vaccipy)
 | PLZ | Ort | Zentrumsname | Link |
 | --- | --- | ------------ | ---- |
 |  | Hessen | Terminservice des Landes Hessen | [Terminbuchung](https://098-iz.impfterminservice.de/impftermine/service?plz=) |
@@ -177,7 +177,7 @@ Du kannst den Code bei jedem Impfzentrum der Gruppe für die Terminsuche verwend
 | 59494 | Soest | Impfzentrum Kreis Soest | [Terminbuchung](https://004-iz.impfterminservice.de/impftermine/service?plz=59494) |
 
 
-### Nordrhein-Westfalen - Gruppe 16
+### Nordrhein-Westfalen - Gruppe 16 (nicht unterstützt durch vaccipy)
 | PLZ | Ort | Zentrumsname | Link |
 | --- | --- | ------------ | ---- |
 |  | Weitere Impfzentren in NRW | Nordrhein | [Terminbuchung](https://227-iz.impfterminservice.de/impftermine/service?plz=) |
