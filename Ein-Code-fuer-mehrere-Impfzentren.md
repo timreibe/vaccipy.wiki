@@ -1,11 +1,11 @@
+# Gruppierung der Impfzentren
 Sicher ist dir schon aufgefallen, dass du deinen Code bei mehreren Impfzentren für die Terminsuche verwenden kannst - 
 aber bei welchen denn eigentlich genau?
 
-**Die Impfzentren sind in 17 Gruppen aufgeteilt.
+**Die Impfzentren sind in 12 Gruppen aufgeteilt.
 Du kannst den Code bei jedem Impfzentrum der Gruppe für die Terminsuche verwenden.**
 
 *Hinweis: Es kann vorkommen, dass manche Code-Konstellationen nicht funktionieren.*
-
 ### Baden-Württemberg - Gruppe 1
 | PLZ | Ort | Zentrumsname | Link |
 | --- | --- | ------------ | ---- |
@@ -110,89 +110,48 @@ Du kannst den Code bei jedem Impfzentrum der Gruppe für die Terminsuche verwend
 ### Hamburg - Gruppe 8
 | PLZ | Ort | Zentrumsname | Link |
 | --- | --- | ------------ | ---- |
-| 20259 | Hamburg | IZ am AGAPLESION DIAKONIEKLINIKUM HAMBURG (nur für altersbedingt Impfberechtigte) | [Terminbuchung](https://226-iz.impfterminservice.de/impftermine/service?plz=20259) |
+| 20259 | Hamburg | Nur für Menschen ab 70 Jahre mit Wohnsitz in HH. Impfzentrum AGAPLESION DIAKONIEKLINIKUM | [Terminbuchung](https://226-iz.impfterminservice.de/impftermine/service?plz=20259) |
+| 21029 | Hamburg | Nur für Menschen ab 70 Jahre mit Wohnsitz in HH. Bergedorf - IZ im Bethesda Krankenhaus | [Terminbuchung](https://226-iz.impfterminservice.de/impftermine/service?plz=21029) |
+| 21075 | Hamburg | Nur für Menschen ab 70 Jahre mit Wohnsitz in HH. Asklepios Klinikum Harburg | [Terminbuchung](https://226-iz.impfterminservice.de/impftermine/service?plz=21075) |
+| 22417 | Hamburg | Nur für Menschen ab 70 Jahre mit Wohnsitz in HH. AK Nord-Heidberg HH Langenhorn | [Terminbuchung](https://226-iz.impfterminservice.de/impftermine/service?plz=22417) |
+| 22457 | Hamburg | Nur für Menschen ab 70 Jahre mit Wohnsitz in HH. Albertinen Krankenhaus IZ an der Kirche | [Terminbuchung](https://226-iz.impfterminservice.de/impftermine/service?plz=22457) |
 
 
 ### Hamburg - Gruppe 9
+
 | PLZ | Ort | Zentrumsname | Link |
 | --- | --- | ------------ | ---- |
 | 20357 | Hamburg | Corona-Impfzentrum Hamburg | [Terminbuchung](https://353-iz.impfterminservice.de/impftermine/service?plz=20357) |
 
 
-### Hessen - Gruppe 10 (nicht unterstützt durch vaccipy)
+### Hessen - Gruppe 10
+
+_Buchung mit `vaccipy` nicht möglich_
+
 | PLZ | Ort | Zentrumsname | Link |
 | --- | --- | ------------ | ---- |
 |  | Hessen | Terminservice des Landes Hessen | [Terminbuchung](https://098-iz.impfterminservice.de/impftermine/service?plz=) |
 
 
 ### Nordrhein-Westfalen - Gruppe 11
-| PLZ | Ort | Zentrumsname | Link |
-| --- | --- | ------------ | ---- |
-| 32130 | Enger | Impfzentrum des Kreises Herford | [Terminbuchung](https://355-iz.impfterminservice.de/impftermine/service?plz=32130) |
-| 45657 | Recklinghausen | Impfzentrum Kreis Recklinghausen | [Terminbuchung](https://355-iz.impfterminservice.de/impftermine/service?plz=45657) |
-| 48268 | Greven | Impfzentrum Kreis Steinfurt | [Terminbuchung](https://355-iz.impfterminservice.de/impftermine/service?plz=48268) |
-| 58256 | Ennepetal | Impfzentrum des Ennepe-Ruhr-Kreises | [Terminbuchung](https://355-iz.impfterminservice.de/impftermine/service?plz=58256) |
-| 58511 | Lüdenscheid | historische Schützenhalle Loh | [Terminbuchung](https://355-iz.impfterminservice.de/impftermine/service?plz=58511) |
 
+_Buchung mit `vaccipy` nicht möglich_
 
-### Nordrhein-Westfalen - Gruppe 12
-| PLZ | Ort | Zentrumsname | Link |
-| --- | --- | ------------ | ---- |
-| 32479 | Hille | Sporthalle Unterlübbe | [Terminbuchung](https://228-iz.impfterminservice.de/impftermine/service?plz=32479) |
-| 44263 | Dortmund | IZ_DO_WarsteinerMusicHall | [Terminbuchung](https://228-iz.impfterminservice.de/impftermine/service?plz=44263) |
-| 46242 | Bottrop | Impfzentrum Bottrop | [Terminbuchung](https://228-iz.impfterminservice.de/impftermine/service?plz=46242) |
-| 59425 | Unna | Kreissporthalle Unna | [Terminbuchung](https://228-iz.impfterminservice.de/impftermine/service?plz=59425) |
-
-
-### Nordrhein-Westfalen - Gruppe 13
-| PLZ | Ort | Zentrumsname | Link |
-| --- | --- | ------------ | ---- |
-| 32657 | Lemgo | Phoenix Contact Arena | [Terminbuchung](https://354-iz.impfterminservice.de/impftermine/service?plz=32657) |
-| 33034 | Brakel | Kreis Höxter | [Terminbuchung](https://354-iz.impfterminservice.de/impftermine/service?plz=33034) |
-| 33334 | Gütersloh | Kreis Gütersloh Impfzentrum | [Terminbuchung](https://354-iz.impfterminservice.de/impftermine/service?plz=33334) |
-| 45891 | Gelsenkirchen | Emscher-Lippe-Halle | [Terminbuchung](https://354-iz.impfterminservice.de/impftermine/service?plz=45891) |
-| 57439 | Attendorn | Impfzentrum für den Kreis Olpe | [Terminbuchung](https://354-iz.impfterminservice.de/impftermine/service?plz=57439) |
-| 58093 | Hagen | Stadthalle Hagen | [Terminbuchung](https://354-iz.impfterminservice.de/impftermine/service?plz=58093) |
-| 59320 | Ennigerloh | Impfzentrum Kreis Warendorf | [Terminbuchung](https://354-iz.impfterminservice.de/impftermine/service?plz=59320) |
-
-
-### Nordrhein-Westfalen - Gruppe 14
-| PLZ | Ort | Zentrumsname | Link |
-| --- | --- | ------------ | ---- |
-| 33154 | Salzkotten | Corona-Impfzentrum Kreis Paderborn | [Terminbuchung](https://100-iz.impfterminservice.de/impftermine/service?plz=33154) |
-| 44627 | Herne | Impfzentrum Herne | [Terminbuchung](https://100-iz.impfterminservice.de/impftermine/service?plz=44627) |
-| 48155 | Münster | Stadt Münster - Impfzentrum | [Terminbuchung](https://100-iz.impfterminservice.de/impftermine/service?plz=48155) |
-| 48249 | Dülmen | IZ_COE_Werksgelände Wiesmann | [Terminbuchung](https://100-iz.impfterminservice.de/impftermine/service?plz=48249) |
-| 59063 | Hamm | Neue Dreifachsporthalle der Friedensschule | [Terminbuchung](https://100-iz.impfterminservice.de/impftermine/service?plz=59063) |
-| 59939 | Olsberg | Impfzentrum Hochsauerlandkreis | [Terminbuchung](https://100-iz.impfterminservice.de/impftermine/service?plz=59939) |
-
-
-### Nordrhein-Westfalen - Gruppe 15
-| PLZ | Ort | Zentrumsname | Link |
-| --- | --- | ------------ | ---- |
-| 33602 | Bielefeld | Stadthalle Bielefeld/Ausstellungshalle | [Terminbuchung](https://004-iz.impfterminservice.de/impftermine/service?plz=33602) |
-| 44791 | Bochum | RuhrCongress Bochum | [Terminbuchung](https://004-iz.impfterminservice.de/impftermine/service?plz=44791) |
-| 46342 | Velen | Impfzentrum Kreis Borken | [Terminbuchung](https://004-iz.impfterminservice.de/impftermine/service?plz=46342) |
-| 57080 | Siegen | Impfzentrum des Kreises Siegen-Wittgenstein | [Terminbuchung](https://004-iz.impfterminservice.de/impftermine/service?plz=57080) |
-| 59494 | Soest | Impfzentrum Kreis Soest | [Terminbuchung](https://004-iz.impfterminservice.de/impftermine/service?plz=59494) |
-
-
-### Nordrhein-Westfalen - Gruppe 16 (nicht unterstützt durch vaccipy)
 | PLZ | Ort | Zentrumsname | Link |
 | --- | --- | ------------ | ---- |
 |  | Weitere Impfzentren in NRW | Nordrhein | [Terminbuchung](https://227-iz.impfterminservice.de/impftermine/service?plz=) |
 
 
-### Sachsen-Anhalt - Gruppe 17
+### Sachsen-Anhalt - Gruppe 12
 | PLZ | Ort | Zentrumsname | Link |
 | --- | --- | ------------ | ---- |
 | 06110 | Halle (Saale) | Impfzentrum II Stadt Halle (Saale) , Sporthalle Heinrich-Pera-Straße | [Terminbuchung](https://356-iz.impfterminservice.de/impftermine/service?plz=06110) |
 | 06112 | Halle (Saale) | Unterimpfzentrum Stadt Halle (Saale) , BG Klinikum Bergmannstrost | [Terminbuchung](https://356-iz.impfterminservice.de/impftermine/service?plz=06112) |
 | 06114 | Halle (Saale) | Unterimpfzentrum Stadt Halle (Saale) , Burgstraße | [Terminbuchung](https://356-iz.impfterminservice.de/impftermine/service?plz=06114) |
-| 06198 | Salzatal | Impfzentrum Saalekreis, Außenstelle Salzatal | [Terminbuchung](https://356-iz.impfterminservice.de/impftermine/service?plz=06198) |
+| 06198 | Salzatal | Impfzentrum Saalekreis, optionale Impfstelle Salzatal | [Terminbuchung](https://356-iz.impfterminservice.de/impftermine/service?plz=06198) |
 | 06217 | Merseburg | Impfzentrum Saalekreis | [Terminbuchung](https://356-iz.impfterminservice.de/impftermine/service?plz=06217) |
-| 06249 | Mücheln | Impfzentrum Saalekreis, Außenstelle Mücheln | [Terminbuchung](https://356-iz.impfterminservice.de/impftermine/service?plz=06249) |
-| 06268 | Obhausen | Impfzentrum Saalekreis, Außenstelle Obhausen | [Terminbuchung](https://356-iz.impfterminservice.de/impftermine/service?plz=06268) |
+| 06249 | Mücheln | Impfzentrum Saalekreis, optionale Impfstelle Mücheln | [Terminbuchung](https://356-iz.impfterminservice.de/impftermine/service?plz=06249) |
+| 06268 | Obhausen | Impfzentrum Saalekreis, optionale Impfstelle Obhausen | [Terminbuchung](https://356-iz.impfterminservice.de/impftermine/service?plz=06268) |
 | 06366 | Köthen | Impfzentrum Landkreis Anhalt-Bitterfeld | [Terminbuchung](https://356-iz.impfterminservice.de/impftermine/service?plz=06366) |
 | 06484 | Quedlinburg | Impfzentrum Landkreis Harz | [Terminbuchung](https://356-iz.impfterminservice.de/impftermine/service?plz=06484) |
 | 06526 | Sangerhausen | Impfzentrum Mansfeld-Südharz | [Terminbuchung](https://356-iz.impfterminservice.de/impftermine/service?plz=06526) |
@@ -213,5 +172,7 @@ Du kannst den Code bei jedem Impfzentrum der Gruppe für die Terminsuche verwend
 | 39340 | Haldensleben | Impfzentrum Landkreis Börde | [Terminbuchung](https://356-iz.impfterminservice.de/impftermine/service?plz=39340) |
 | 39418 | Staßfurt | Impfzentrum Salzlandkreis am Standort AMEOS Klinikum Staßfurt ehm. Kinderklinik | [Terminbuchung](https://356-iz.impfterminservice.de/impftermine/service?plz=39418) |
 | 39576 | Stendal | Impfzentrum Stendal | [Terminbuchung](https://356-iz.impfterminservice.de/impftermine/service?plz=39576) |
+| 39576 | Stendal | Impfzentrum Stendal, Außenstelle Turnhalle Berufsschulzentrum Stendal | [Terminbuchung](https://356-iz.impfterminservice.de/impftermine/service?plz=39576) |
 | 39624 | Kalbe (Milde) OT Kakerbeck | Impfzentrum Gardelegen, Außenstelle Kakerbeck | [Terminbuchung](https://356-iz.impfterminservice.de/impftermine/service?plz=39624) |
 | 39638 | Gardelegen | Impfzentrum des Altmarkkreis Salzwedel | [Terminbuchung](https://356-iz.impfterminservice.de/impftermine/service?plz=39638) |
+
