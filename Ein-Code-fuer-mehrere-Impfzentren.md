@@ -110,15 +110,14 @@ Du kannst den Code bei jedem Impfzentrum der Gruppe für die Terminsuche verwend
 ### Hamburg - Gruppe 8
 | PLZ | Ort | Zentrumsname | Link |
 | --- | --- | ------------ | ---- |
-| 20259 | Hamburg | Nur für Menschen ab 70 Jahre mit Wohnsitz in HH. Impfzentrum AGAPLESION DIAKONIEKLINIKUM | [Terminbuchung](https://226-iz.impfterminservice.de/impftermine/service?plz=20259) |
-| 21029 | Hamburg | Nur für Menschen ab 70 Jahre mit Wohnsitz in HH. Bergedorf - IZ im Bethesda Krankenhaus | [Terminbuchung](https://226-iz.impfterminservice.de/impftermine/service?plz=21029) |
-| 21075 | Hamburg | Nur für Menschen ab 70 Jahre mit Wohnsitz in HH. Asklepios Klinikum Harburg | [Terminbuchung](https://226-iz.impfterminservice.de/impftermine/service?plz=21075) |
-| 22417 | Hamburg | Nur für Menschen ab 70 Jahre mit Wohnsitz in HH. AK Nord-Heidberg HH Langenhorn | [Terminbuchung](https://226-iz.impfterminservice.de/impftermine/service?plz=22417) |
-| 22457 | Hamburg | Nur für Menschen ab 70 Jahre mit Wohnsitz in HH. Albertinen Krankenhaus IZ an der Kirche | [Terminbuchung](https://226-iz.impfterminservice.de/impftermine/service?plz=22457) |
+| 20259 | Hamburg | Nur für Menschen ab 60 Jahre mit Wohnsitz in HH. Impfzentrum AGAPLESION DIAKONIEKLINIKUM | [Terminbuchung](https://226-iz.impfterminservice.de/impftermine/service?plz=20259) |
+| 21029 | Hamburg | Nur für Menschen ab 60 Jahre mit Wohnsitz in HH. Bergedorf - IZ im Bethesda Krankenhaus | [Terminbuchung](https://226-iz.impfterminservice.de/impftermine/service?plz=21029) |
+| 21075 | Hamburg | Nur für Menschen ab 60 Jahre mit Wohnsitz in HH. Asklepios Klinikum Harburg | [Terminbuchung](https://226-iz.impfterminservice.de/impftermine/service?plz=21075) |
+| 22417 | Hamburg | Nur für Menschen ab 60 Jahre mit Wohnsitz in HH. AK Nord-Heidberg HH Langenhorn | [Terminbuchung](https://226-iz.impfterminservice.de/impftermine/service?plz=22417) |
+| 22457 | Hamburg | Nur für Menschen ab 60 Jahre mit Wohnsitz in HH. Albertinen Krankenhaus IZ an der Kirche | [Terminbuchung](https://226-iz.impfterminservice.de/impftermine/service?plz=22457) |
 
 
 ### Hamburg - Gruppe 9
-
 | PLZ | Ort | Zentrumsname | Link |
 | --- | --- | ------------ | ---- |
 | 20357 | Hamburg | Corona-Impfzentrum Hamburg | [Terminbuchung](https://353-iz.impfterminservice.de/impftermine/service?plz=20357) |
@@ -171,8 +170,8 @@ _Buchung mit `vaccipy` nicht möglich_
 | 39288 | Burg | Stadthalle Burg | [Terminbuchung](https://356-iz.impfterminservice.de/impftermine/service?plz=39288) |
 | 39340 | Haldensleben | Impfzentrum Landkreis Börde | [Terminbuchung](https://356-iz.impfterminservice.de/impftermine/service?plz=39340) |
 | 39418 | Staßfurt | Impfzentrum Salzlandkreis am Standort AMEOS Klinikum Staßfurt ehm. Kinderklinik | [Terminbuchung](https://356-iz.impfterminservice.de/impftermine/service?plz=39418) |
+| 39539 | Havelberg | Impfzentrum Stendal, Außenstelle Havelberg Genthiner Straße 17 | [Terminbuchung](https://356-iz.impfterminservice.de/impftermine/service?plz=39539) |
 | 39576 | Stendal | Impfzentrum Stendal | [Terminbuchung](https://356-iz.impfterminservice.de/impftermine/service?plz=39576) |
 | 39576 | Stendal | Impfzentrum Stendal, Außenstelle Turnhalle Berufsschulzentrum Stendal | [Terminbuchung](https://356-iz.impfterminservice.de/impftermine/service?plz=39576) |
 | 39624 | Kalbe (Milde) OT Kakerbeck | Impfzentrum Gardelegen, Außenstelle Kakerbeck | [Terminbuchung](https://356-iz.impfterminservice.de/impftermine/service?plz=39624) |
 | 39638 | Gardelegen | Impfzentrum des Altmarkkreis Salzwedel | [Terminbuchung](https://356-iz.impfterminservice.de/impftermine/service?plz=39638) |
-
